@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
-
+import logoImg from './assets/images/logo.png';
 import { ArrowRight, ExternalLink, GraduationCap, MonitorPlay } from 'lucide-react';
 import { useState } from 'react';
 import { CurriculumSection } from './components/CurriculumSection';
@@ -292,7 +292,7 @@ export default function App() {
             <div className="md:col-span-5">
               <div className="flex items-center gap-2">
   <img
-    src="/logo.png"
+    src={logoImg}
     alt="EduOldPro 精专教育"
     className="h-8 w-auto object-contain"
   />
