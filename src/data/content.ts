@@ -131,14 +131,14 @@ export const CONTENT: Record<Lang, SiteContent> = {
       kicker: '优质的教育，成功的基石 · 2027 Form 1 招生',
       title: '2027 Form 1 线上精专补习班',
       subtitle:
-        '由教育系硕士、在读博士、前国中老师与补习学院院长（古来）、现任高教讲师 Michael Ong 亲自执教。在家就能上，20 人小班互动，提前帮华小生搭好跨越语言与思维的桥梁。',
+        '由教育系硕士、在读博士、前国中老师与补习学院院长（古来）、现任高教讲师 Michael Ong 亲自执教。在家就能上，15 人小班互动，提前帮华小生搭好跨越语言与思维的桥梁。',
       earlyBirdNote: '2027 年 1 月 1 日前报名，免付 RM20 一次性报名费',
       primaryCta: '立即 WhatsApp 报名咨询',
       secondaryCta: '查看三大课程',
       imageAlt: '学生在安静书桌前透过笔记本电脑参加实时线上补习课程',
       facts: [
         { value: 'RM60', label: '每科每月学费 · 三科全报 RM180' },
-        { value: '15 人15 人', label: '小班制上限 · 实时互动教学' },
+        { value: '15 人', label: '小班制上限 · 实时互动教学' },
         { value: '1.5 小时', label: '每科每周 1 堂 · Google Meet 直播' },
         { value: 'BM · Math · EN', label: '涵盖初中三大关键核心主科' },
       ],
