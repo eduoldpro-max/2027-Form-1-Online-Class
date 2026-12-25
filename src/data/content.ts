@@ -304,7 +304,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
         '随堂电子笔记与课后练习题',
       ],
       ctaHeading: '立即锁定 2027 早鸟名额',
-      ctaSubheading: '选好科目后，直接点击下方按钮透过 WhatsApp 联系我们完成报名。20 人小班额满即止。',
+      ctaSubheading: '选好科目后，直接点击下方按钮透过 WhatsApp 联系我们完成报名。15 人小班额满即止。',
       ctaSummaryLabel: '目前试算选择',
       primaryWhatsappBtn: '立即 WhatsApp 报名',
       phoneLine: '或讯息 / 致电：012-4077603',
