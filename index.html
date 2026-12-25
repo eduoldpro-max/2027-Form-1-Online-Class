@@ -43,7 +43,7 @@ src="https://www.facebook.com/tr?id=3385005708555639&ev=PageView&noscript=1"
  <script>
   document.addEventListener('click', function (e) {
     const link = e.target.closest('a');
-    if (link && (link.href.includes('wa.link') || link.href.includes('wa.me'))) {
+    if (link && (link.href.includes('wa.link') || link.href.includes('wa.me') || link.href.includes('whatsapp.com'))) {
       if (typeof fbq === 'function') {
         fbq('track', 'Contact');
       }
