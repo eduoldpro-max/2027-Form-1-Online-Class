@@ -130,7 +130,7 @@ export default function App() {
                       alt={t.hero.imageAlt}
                       referrerPolicy="no-referrer"
                       onError={() => setHeroImgFailed(true)}
-                      className="aspect-[16/10] h-full w-full object-cover lg:aspect-auto"
+                      className="aspect-video w-full object-contain my-auto"
                     />
                     <div
                       aria-hidden="true"
