@@ -122,7 +122,7 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="relative overflow-hidden rounded-xl border border-white/12 bg-[#112B49] lg:col-span-6">
+              <div className="relative self-center overflow-hidden rounded-xl border border-white/12 bg-[#112B49] lg:col-span-6">
                 {!heroImgFailed ? (
                   <>
                     <img
@@ -290,9 +290,16 @@ export default function App() {
         <div className="mx-auto max-w-[1320px] px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
             <div className="md:col-span-5">
-              <p className="text-base font-bold tracking-tight text-[#0B1F36]">
-                {t.nav.brand}
-              </p>
+              <div className="flex items-center gap-2">
+  <img
+    src="/logo.png"
+    alt="EduOldPro 精专教育"
+    className="h-8 w-auto object-contain"
+  />
+  <p className="text-base font-bold tracking-tight text-[#0B1F36]">
+    {t.nav.brand}
+  </p>
+</div>
               <p className="mt-2 max-w-sm text-sm leading-relaxed text-slate-600">
                 {t.footer.tagline}
               </p>
