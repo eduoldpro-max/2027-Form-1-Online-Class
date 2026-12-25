@@ -1,3 +1,4 @@
+import logoImg from '../assets/images/logo.png';
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { SiteContent, WHATSAPP_URL } from '../data/content';
@@ -12,11 +13,16 @@ export function Header({ content }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0B1F36]/95 backdrop-blur-md">
       <div className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between gap-6 px-6 lg:px-8">
-        <a
+     <a
           href="#top"
-          className="text-base font-semibold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E2C15B]"
+          className="flex items-center gap-2 text-base font-semibold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E2C15B]"
         >
-          {content.brand}
+          <img
+            src={logoImg}
+            alt="EduOldPro 精专教育"
+            className="h-8 w-auto shrink-0 object-contain"
+          />
+          <span>{content.brand}</span>
         </a>
 
         <nav
@@ -39,7 +45,7 @@ export function Header({ content }: HeaderProps) {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden min-h-[40px] items-center justify-center rounded-md bg-[#C9A227] px-5 py-2 text-sm font-semibold text-[#0B1F36] transition-colors duration-150 hover:bg-[#E2C15B] whitespace-nowrap shrink-0 sm:inline-flex focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E2C15B]"
+            className="hidden min-h-[40px] items-center justify-center rounded-md bg-[#C9A227] px-5 py-2 text-sm font-semibold text-[#0B1F36] transition-colors duration-150 hover:bg-[#25D366] whitespace-nowrap shrink-0 sm:inline-flex focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E2C15B]"
           >
             {content.cta}
           </a>
