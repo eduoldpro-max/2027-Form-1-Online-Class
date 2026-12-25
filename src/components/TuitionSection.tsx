@@ -241,7 +241,7 @@ export function TuitionSection({
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-md bg-[#C9A227] px-6 py-3.5 text-base font-bold text-[#0B1F36] transition-colors duration-150 hover:bg-[#25D366] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B1F36]"
+                className="inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-md bg-[#25D366] px-6 py-3.5 text-base font-bold text-[#0B1F36] transition-colors duration-150 hover:bg-[#1ebe5d] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B1F36]"
               >
                 <span>{content.primaryWhatsappBtn}</span>
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
