@@ -1,0 +1,6 @@
+{
+  "name": "EduOldPro 精专教育",
+  "description": "2027 Form 1 线上精专补习班 — 由教育系硕士、在读博士 Michael Ong 亲自执教，涵盖马来文、数学与英文三大主科。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
