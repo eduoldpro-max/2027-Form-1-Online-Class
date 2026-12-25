@@ -138,7 +138,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
       imageAlt: '学生在安静书桌前透过笔记本电脑参加实时线上补习课程',
       facts: [
         { value: 'RM60', label: '每科每月学费 · 三科全报 RM180' },
-        { value: '20 人', label: '小班制上限 · 实时互动教学' },
+        { value: '15 人15 人', label: '小班制上限 · 实时互动教学' },
         { value: '1.5 小时', label: '每科每周 1 堂 · Google Meet 直播' },
         { value: 'BM · Math · EN', label: '涵盖初中三大关键核心主科' },
       ],
@@ -171,7 +171,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
         {
           index: '03.',
           title: '重建学习自信',
-          desc: '20 人小班直播让每位学生都能互动提问，在进入新环境前先稳住节奏。',
+          desc: '15 人小班直播让每位学生都能互动提问，在进入新环境前先稳住节奏。',
         },
       ],
       imageAlt: 'EduOldPro 精专教育主讲导师 Michael Ong 肖像',
@@ -180,7 +180,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
       kicker: '课程与时间表',
       heading: '每周一堂 · 精准突破三大主科',
       subheading:
-        'Google Meet 实时直播（Live）· 每科每周 1 堂（1.5 小时）· 20 人小班制 · 附送电子笔记与练习',
+        'Google Meet 实时直播（Live）· 每科每周 1 堂（1.5 小时）· 15 人小班制 · 附送电子笔记与练习',
       filterAll: '全部科目',
       bmSyllabusTitle: 'BM 得分结构速览',
       bmSyllabusSub: '针对华小升国中 Malay 衔接核心模块',
@@ -299,7 +299,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
       totalFirstMonthLabel: '首月预计费用',
       includedHeading: '每科课程均包含',
       includedItems: [
-        '20 人小班制 Google Meet 实时直播互动',
+        '15 人小班制 Google Meet 实时直播互动',
         '每科每周 1 堂，每堂 1.5 小时精讲',
         '随堂电子笔记与课后练习题',
       ],
@@ -327,7 +327,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
           a: '所有课程皆通过 Google Meet 进行实时直播（Live）教学，手机、平板或电脑打开链接即可进入教室，同时附送电子笔记与练习。',
         },
         {
-          q: '为什么限制 20 人小班制？',
+          q: '为什么限制 15 人小班制？',
           a: '小班制能确保导师 Michael Ong 在 1.5 小时的直播课中兼顾互动与跟进，学生遇到不懂的题型也能即时发问，而不是单向看录播。',
         },
         {
@@ -367,7 +367,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
       imageAlt: 'Student attending a live online tuition class at a quiet desk with a laptop',
       facts: [
         { value: 'RM60', label: 'Per subject / month · RM180 for all 3' },
-        { value: '20 Max', label: 'Small live class for real interaction' },
+        { value: '15 Max', label: 'Small live class for real interaction' },
         { value: '1.5 hrs', label: 'Weekly live session via Google Meet' },
         { value: 'BM · Math · EN', label: 'Three core secondary foundation subjects' },
       ],
@@ -528,12 +528,12 @@ export const CONTENT: Record<Lang, SiteContent> = {
       totalFirstMonthLabel: 'Estimated first month',
       includedHeading: 'Included with every subject',
       includedItems: [
-        'Small live Google Meet class capped at 20 students',
+        'Small live Google Meet class capped at 15 students',
         '1 focused 1.5-hour live lesson per subject weekly',
         'Digital notes and structured practice sheets',
       ],
       ctaHeading: 'Lock in your 2027 early-bird seat',
-      ctaSubheading: 'Pick your preferred subjects, then message us directly on WhatsApp to confirm registration. Each class is capped at 20 students.',
+      ctaSubheading: 'Pick your preferred subjects, then message us directly on WhatsApp to confirm registration. Each class is capped at 15 students.',
       ctaSummaryLabel: 'Selected plan',
       primaryWhatsappBtn: 'Message on WhatsApp',
       phoneLine: 'Or message / call: 012-4077603',
@@ -556,7 +556,7 @@ export const CONTENT: Record<Lang, SiteContent> = {
           a: 'All classes are conducted live on Google Meet. Students can join from a laptop, tablet, or phone, and receive digital notes and practice exercises.',
         },
         {
-          q: 'Why keep each class capped at 20 students?',
+          q: 'Why keep each class capped at 15 students?',
           a: 'A 20-student cap keeps live sessions interactive so Michael Ong can check understanding and address student questions during the 1.5-hour lesson.',
         },
         {
