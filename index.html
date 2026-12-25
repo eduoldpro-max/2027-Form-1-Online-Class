@@ -40,6 +40,16 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=3385005708555639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+ <script>
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a');
+    if (link && (link.href.includes('wa.link') || link.href.includes('wa.me'))) {
+      if (typeof fbq === 'function') {
+        fbq('track', 'Contact');
+      }
+    }
+  });
+</script>
     <link rel="icon" type="image/png" href="/logo.png" />
   </head>
   <body class="bg-[#F6F7F9] text-[#0F1D2E] antialiased selection:bg-[#C9A227]/25 selection:text-[#0B1F36]">
