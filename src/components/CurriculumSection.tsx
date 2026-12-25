@@ -153,7 +153,7 @@ export function CurriculumSection({
                       className="h-full w-full object-cover"
                     />
                   ) : (
-                    <div className="flex h-full flex-col justify-between bg-[#0B1F36] p-8 text-white">
+                    <div className="flex h-full flex-col justify-start bg-[#0B1F36] p-8 text-white">
                       <div>
                         <div className="flex items-center gap-2 text-xs font-medium text-[#E2C15B]">
                           <BookOpen className="h-4 w-4" aria-hidden="true" />
