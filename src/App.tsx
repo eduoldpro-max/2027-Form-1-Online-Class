@@ -284,7 +284,33 @@ export default function App() {
         {/* FAQ Accordion */}
         <FaqSection content={t.faq} />
       </main>
-
+{/* Final Conversion CTA Band */}
+      <section className="bg-[#0B1F36] py-16 text-center text-white">
+        <div className="mx-auto max-w-[1320px] px-6 lg:px-8">
+          <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+            2027 年 1 月 1 日前报名，直接免付 RM20 报名费
+          </h2>
+          <div className="mt-8 flex flex-col items-center justify-center gap-4">
+            <a
+              href="https://wa.me/60124077603?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%8A%A5%E5%90%8D%202027%20Form%201%20%E7%BA%BF%E4%B8%8A%E7%B2%BE%E4%B8%93%E8%A1%A5%E4%B9%A0%E7%8F%AD"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-lg bg-[#25D366] px-8 py-3.5 text-base font-bold text-[#0B1F36] transition hover:bg-[#1ebe5d]"
+            >
+              立即 WhatsApp 报名 →
+            </a>
+            <p className="text-sm text-slate-300">
+              或讯息 / 致电：
+              <a
+                href="tel:+60124077603"
+                className="font-semibold text-white underline underline-offset-4 hover:text-[#E2C15B]"
+              >
+                012-4077603
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
       {/* Quiet Editorial Footer */}
       <footer className="border-t border-slate-200 bg-[#F6F7F9] py-14">
         <div className="mx-auto max-w-[1320px] px-6 lg:px-8">
